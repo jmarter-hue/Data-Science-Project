@@ -1,0 +1,4 @@
+in my univariate example i filtered to only use the base_experience and name columns
+in my bivariate example i filtered to only use the types and name columns
+in my measure of spread example i filtered to see the mean median and std of the base_experience\
+in my linear regression example i filtered to only use the height and weight columns

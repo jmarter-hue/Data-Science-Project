@@ -1,0 +1,4 @@
+When I was originally making my code I had dropped the height and weight columns from my data,
+ I then realized this would've been a problem since those columns were really the only number
+ based data I had in my dataset. I then reverted this change in the final product to fit with
+ the rubric requirments.
